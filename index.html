@@ -315,4 +315,6 @@ tree('#stud',['student',[['open\naccount'],['semester*',[['register',[['class*',
  ov(95,90,'user_id',1)+ov(245,90,'late_count')+ov(815,90,'book_id',1)+ov(965,90,'times_out')+ov(410,70,'out_time')+ov(530,35,'due_time')+ov(650,70,'fine')+
  isa(230,310)+isa(830,310)+ent(120,420,'Student')+ent(340,420,'Faculty')+ent(720,420,'Regular')+ent(940,420,'Reserved')+
  ov(120,515,'loan_months: 1')+ov(340,515,'loan_months: 2')+ov(720,515,'fine_per_day')+ov(940,515,'fine_per_hour')+txt(318,190,'0 or 1','start',14)+txt(750,190,'many','end',14)}
-}</script></body></html>
+}</script><style>.swipe{font-size:13px;color:var(--soft,#777);margin:4px 0 0}</style>
+<script>{const add=()=>{for(const s of document.querySelectorAll('.scroll')){const n=s.nextElementSibling,has=n&&n.classList.contains('swipe'),need=s.clientWidth>0&&s.scrollWidth>s.clientWidth+4;if(need&&!has){const p=document.createElement('p');p.className='swipe';p.textContent='Swipe sideways to see the rest \u2192';s.after(p)}else if(!need&&has)n.remove()}};addEventListener('load',add);addEventListener('resize',add);document.addEventListener('toggle',()=>setTimeout(add,50),true);setTimeout(add,800)}</script>
+</body></html>
